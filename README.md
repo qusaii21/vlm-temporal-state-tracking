@@ -9,7 +9,6 @@
 
 **Author:** Qusai Shergardwala ([qusaishergardwala@gmail.com](mailto:qusaishergardwala@gmail.com) · [GitHub](https://github.com/qusaii21))  
 **Research Focus:** Computer Vision · Video Understanding · Vision-Language Models · Temporal Reasoning  
-*Prepared for MSc Computer Vision Application at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI).*
 
 ---
 
@@ -192,7 +191,7 @@ If you find this work or methodology useful, please cite:
 ---
 
 ## 📬 Contact & Research Trajectory
-This project forms part of my research preparation for graduate studies at **MBZUAI**, focusing on:
+This project forms part of my research preparation for graduate studies, focusing on:
 $$\text{Computer Vision} \longrightarrow \text{Video Understanding} \longrightarrow \text{Vision-Language Models} \longrightarrow \text{Temporal Reasoning}$$
 
 For inquiries or collaborations, contact **Qusai Shergardwala** at [qusaishergardwala@gmail.com](mailto:qusaishergardwala@gmail.com).
